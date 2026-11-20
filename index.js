@@ -5,7 +5,7 @@ const { z } = require("zod");
 const JZZ = require('jzz');
 
 const name = 'midi-mcp';
-const version = '0.0.4';
+const version = '0.0.5';
 const server = new McpServer({ name, version });
 
 server.registerTool(
