@@ -18,7 +18,7 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "jzz": "^1.9.6",
     "jzz-synth-tiny": "^1.4.4",
-    "node-web-audio-api": "^2.2.0",
+    "node-web-audio-api": "^2.3.0",
     "zod": "^4.6.7"
   },
   "repository": {

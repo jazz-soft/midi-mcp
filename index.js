@@ -2,11 +2,16 @@
 const { McpServer } = require("@modelcontextprotocol/sdk/server/mcp.js");
 const { StdioServerTransport } = require("@modelcontextprotocol/sdk/server/stdio.js");
 const { z } = require("zod");
-const JZZ = require('jzz');
+const WAAPI = require("node-web-audio-api");
+const JZZ = require("jzz");
+require("jzz-synth-tiny")(JZZ);
 
 const name = 'midi-mcp';
 const version = '0.0.5';
 const server = new McpServer({ name, version });
+
+global.window = { AudioContext: WAAPI.AudioContext };
+JZZ.synth.Tiny.register("Web Audio Synth");
 
 server.registerTool(
   "get_midi_time",
