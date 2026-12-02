@@ -44,7 +44,8 @@ Windows PowerShell: `code $env:AppData\anythingllm-desktop\storage\plugins\anyth
 ```
 
 ### VSCode
-`code .vscode\mcp.json`
+`code .vscode\mcp.json` (deprecated), or  
+`code .mcp.json`
 ```json
 {
   "servers": {
