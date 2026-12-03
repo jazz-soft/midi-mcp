@@ -44,8 +44,11 @@ Windows PowerShell: `code $env:AppData\anythingllm-desktop\storage\plugins\anyth
 ```
 
 ### VSCode
+#### Workspace configuration:
 `code .vscode\mcp.json` (deprecated), or  
 `code .mcp.json`
+#### or Global configuration:
+`Ctrl-Shift-P` `MCP: Open Workspace Configuration`
 ```json
 {
   "servers": {
